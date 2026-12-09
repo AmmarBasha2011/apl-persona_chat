@@ -1,20 +1,20 @@
 {
-  "name": "persona_chat",
-  "package": "persona-chat",
-  "version": "1.0.0",
-  "title": "مكتبة persona_chat — مكتبة persona_chat للغة APL للغة APL",
-  "description": "مكتبة persona_chat للغة APL. كلمات عربية للغة APL تلف حزمة persona_chat.",
-  "entry": "persona_chat_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "persona-chat"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "persona_chat"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-persona_chat"
+ "name": "persona_chat",
+ "package": "persona-chat",
+ "version": "1.0.0",
+ "title": "مكتبة persona_chat للغة APL",
+ "description": "مكتبة persona_chat للغة APL. كلمات عربية للغة APL تلف حزمة persona_chat.",
+ "entry": "persona_chat_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "persona-chat"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "persona_chat"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-persona_chat"
 }
