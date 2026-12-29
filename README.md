@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة persona_chat للغة APL
 
 مكتبة persona_chat للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `persona_chat`.
